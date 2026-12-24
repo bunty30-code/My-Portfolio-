@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Yadav Anish Ajeet — Full Stack Web Developer and BCA 3rd Year student from Surat, Gujarat.">
+  <title>Yadav Anish Ajeet | Full Stack Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header & Navigation Menu (Flexbox + CSS-only Mobile Menu) -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">YA</span>
+        <span class="brand-text">Yadav Anish Ajeet</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Technical Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Full-Stack Internship Opportunities
+          </p>
+          <h1>Hi, I'm <span class="accent-text">Yadav Anish Ajeet</span></h1>
+          <p class="hero-role">Full Stack Web Developer</p>
+          <p class="hero-summary">
+            Detail-oriented Bachelor of Computer Applications (BCA, 3rd Year) student from Surat, Gujarat,
+            building modern, responsive, and scalable full-stack web applications with React.js, Laravel,
+            Node.js, and SQL/NoSQL databases.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Profiles">
+            <a href="https://github.com/bunty30-code" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/anish-yadav-1672b0395" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:an908103@gmail.com" class="social-pill">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/>
+              </svg>
+              <span>an908103@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="profile-card">
+            <div class="profile-image-wrap">
+              <img src="assets/profile.jpg" alt="Portrait of Yadav Anish Ajeet, Full Stack Web Developer">
+            </div>
+            <figcaption class="profile-caption">
+              <span class="profile-name">Yadav Anish Ajeet</span>
+              <span class="profile-meta">BCA (3rd Year) · 8.9 CGPA</span>
+              <span class="profile-location">Surat, Gujarat, India</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">01 / About Me</p>
+          <h2>Building Practical Web Solutions</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-bio">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Yadav Anish Ajeet</strong>, a detail-oriented student pursuing a
+              <strong>Bachelor of Computer Applications (BCA, 3rd Year)</strong> at Udhna Citizen College,
+              affiliated with Veer Narmad South Gujarat University (VNSGU), Surat.
+            </p>
+            <p>
+              I have solid fundamentals in programming and modern web technologies across both frontend
+              and backend development — working with <strong>React.js, Redux Toolkit, Laravel, Node.js,
+              MySQL, and MongoDB</strong> to create clean interfaces and reliable RESTful APIs.
+            </p>
+            <p>
+              I am actively seeking a software engineering or web development internship where I can
+              collaborate with experienced developers, solve real-world problems, and grow continuously.
+            </p>
+          </article>
+
+          <div class="about-highlights">
+            <div class="card highlight-card">
+              <span class="highlight-value">8.9 / 10</span>
+              <span class="highlight-label">BCA CGPA (up to 4th Sem)</span>
+            </div>
+            <div class="card highlight-card">
+              <span class="highlight-value">Full Stack</span>
+              <span class="highlight-label">React, Laravel &amp; Node.js</span>
+            </div>
+            <div class="card highlight-card">
+              <span class="highlight-value">Surat, GJ</span>
+              <span class="highlight-label">Based in Gujarat, India</span>
+            </div>
+            <div class="card highlight-card">
+              <span class="highlight-value">2024 – 2027</span>
+              <span class="highlight-label">BCA Graduating Batch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">02 / Education</p>
+          <h2>Academic Background</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="card edu-card">
+            <div class="edu-top">
+              <span class="edu-year">2024 – 2027</span>
+              <span class="edu-status">Pursuing (3rd Year)</span>
+            </div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="edu-school">Udhna Citizen College</p>
+            <p class="edu-board">Veer Narmad South Gujarat University (VNSGU) · Surat, Gujarat</p>
+            <div class="edu-score">
+              <span>CGPA / Performance</span>
+              <strong>8.9 / 10 (up to 4th Semester)</strong>
+            </div>
+          </article>
+
+          <article class="card edu-card">
+            <div class="edu-top">
+              <span class="edu-year">2023 – 2024</span>
+              <span class="edu-status edu-status-done">Completed</span>
+            </div>
+            <h3>Higher Secondary (12th — Commerce)</h3>
+            <p class="edu-school">Gujarat Secondary and Higher Secondary Education Board (GSEB)</p>
+            <p class="edu-board">Surat, Gujarat</p>
+            <div class="edu-score">
+              <span>Percentage</span>
+              <strong>72%</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">03 / Technical Skills</p>
+          <h2>Core Stack &amp; Developer Tools</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card">
+            <h3>Languages</h3>
+            <ul class="skill-tags">
+              <li>JavaScript (ES6+)</li>
+              <li>PHP 8</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Frontend</h3>
+            <ul class="skill-tags">
+              <li>React.js</li>
+              <li>Vite</li>
+              <li>Redux Toolkit</li>
+              <li>React Router</li>
+              <li>Axios</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Backend</h3>
+            <ul class="skill-tags">
+              <li>Laravel</li>
+              <li>RESTful APIs</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Databases</h3>
+            <ul class="skill-tags">
+              <li>MySQL</li>
+              <li>MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Tools &amp; Workflow</h3>
+            <ul class="skill-tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Postman</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">04 / Projects</p>
+          <h2>Featured Full-Stack Project</h2>
+        </div>
+
+        <article class="card project-showcase">
+          <div class="project-overview">
+            <span class="project-badge">Full-Stack Web Application</span>
+            <h3>LearnSpace — Online Learning Management System</h3>
+            <p class="project-desc">
+              A complete full-stack online learning management platform built for students and
+              administrators. Designed with secure role-based access, RESTful API architecture,
+              interactive learning dashboards, and automated certificate delivery.
+            </p>
+
+            <div class="project-stack">
+              <h4>Tech Stack</h4>
+              <ul class="skill-tags">
+                <li>React.js</li>
+                <li>Laravel</li>
+                <li>MySQL</li>
+                <li>Redux Toolkit</li>
+                <li>Tailwind CSS</li>
+                <li>Recharts</li>
+                <li>jsPDF</li>
+              </ul>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/bunty30-code" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Explore on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="project-features">
+            <div class="feature-item">
+              <h4>Role-Based Authentication</h4>
+              <p>Separate authenticated workflows for students and administrators implemented using Laravel Sanctum and React Router.</p>
+            </div>
+            <div class="feature-item">
+              <h4>RESTful APIs &amp; Dashboards</h4>
+              <p>Interactive dashboards powering course management, lessons, enrollments, project submissions, notifications, and progress tracking.</p>
+            </div>
+            <div class="feature-item">
+              <h4>Quiz Evaluation &amp; Analytics</h4>
+              <p>Built-in quiz scoring engine paired with dynamic visual analytics charts powered by Recharts.</p>
+            </div>
+            <div class="feature-item">
+              <h4>QR-Verified PDF Certificates</h4>
+              <p>Automated certificate generation featuring QR verification and instant downloadable PDF support via jsPDF.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">05 / Contact</p>
+          <h2>Let's Connect</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info">
+            <h3>Direct Contact Details</h3>
+            <p class="contact-intro">
+              Have an internship opportunity, project idea, or question? Reach out directly via email,
+              phone, or connect with me on LinkedIn and GitHub.
+            </p>
+
+            <address class="contact-list">
+              <a href="mailto:an908103@gmail.com" class="contact-item">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">an908103@gmail.com</span>
+              </a>
+              <a href="tel:+919081032089" class="contact-item">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91-9081032089</span>
+              </a>
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Surat, Gujarat, India</span>
+              </div>
+              <a href="https://www.linkedin.com/in/anish-yadav-1672b0395" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/anish-yadav-1672b0395</span>
+              </a>
+              <a href="https://github.com/bunty30-code" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/bunty30-code</span>
+              </a>
+            </address>
+          </div>
+
+          <form class="card contact-form" action="mailto:an908103@gmail.com" method="post" enctype="text/plain">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship / Collaboration" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send via Email App</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Yadav Anish Ajeet. Built with pure HTML5 &amp; CSS3.</p>
+      <div class="footer-links">
+        <a href="#home">Back to Top</a>
+        <a href="https://github.com/bunty30-code" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/anish-yadav-1672b0395" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
